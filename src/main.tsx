@@ -1,13 +1,13 @@
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import { ThemeProvider } from '@/context/ThemeContext';
-import App from './App.tsx';
-import './index.css';
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { ThemeProvider } from "@/context/ThemeContext";
+import { AppRouter } from "@/routes";
+import "./index.css";
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <ThemeProvider defaultTheme="system">
-      <App />
-    </ThemeProvider>
-  </StrictMode>
+createRoot(document.getElementById("root")!).render(
+	<StrictMode>
+		<ThemeProvider defaultTheme="system">
+			<AppRouter />
+		</ThemeProvider>
+	</StrictMode>,
 );
