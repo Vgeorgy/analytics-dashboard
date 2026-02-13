@@ -57,3 +57,7 @@ Biome handles linting and formatting:
 After making changes, always run:
 
 pnpm lint:fix && pnpm tsc --noEmit
+
+## Workflow
+
+Assume dev server is always running!
